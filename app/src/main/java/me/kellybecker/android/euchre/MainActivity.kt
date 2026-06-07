@@ -48,9 +48,9 @@ import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.filter
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
-import me.kellybecker.android.euchre.logic.Card
-import me.kellybecker.android.euchre.logic.Game
-import me.kellybecker.android.euchre.logic.WSData
+import me.kellybecker.android.euchre.logic.euchre.Card
+import me.kellybecker.android.euchre.logic.euchre.Game
+import me.kellybecker.android.euchre.logic.euchre.WSData
 import me.kellybecker.android.euchre.ui.theme.EuchreTheme
 import java.net.URI
 

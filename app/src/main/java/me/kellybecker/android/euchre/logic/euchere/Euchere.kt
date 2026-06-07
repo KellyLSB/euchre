@@ -1,4 +1,4 @@
-package me.kellybecker.android.euchre.logic
+package me.kellybecker.android.euchre.logic.euchre
 
 import android.content.Context
 import android.util.Log
@@ -1180,6 +1180,8 @@ class Card(val suit: String, val card: String) {
     }
 
     override fun toString(): String {
+        //return "\uD83C\uDCA1"
+
         return "${this.suit}${this.card}"
     }
 }
